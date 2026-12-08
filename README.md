@@ -18,7 +18,8 @@ ________________________________________<br>
 ________________________________________
 # Network Topology Diagram
 (Insert your Packet Tracer screenshot showing R1 ↔ R2 serial link, each router connected to two switches with PCs attached.)<br>
-________________________________________
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/f8921dc0-8fb9-4cce-9a1f-2eaac6ce1c47" />
+
 # Addressing Table
 Device	Interface	IP Address	Subnet Mask	Default Gateway<br>
 R1	G0/0	(1st host of Subnet 0)	(Mask)	N/A<br>
@@ -113,7 +114,19 @@ ________________________________________<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
 •	show ip interface brief on R1 and R2<br>
+
+<img width="1919" height="1079" alt="Screenshot 2026-12-08 212551 - Copy (2)" src="https://github.com/user-attachments/assets/4a50a7b3-0e31-4d2e-9c99-be8f6be74fae" />
+
 •	Successful pings PC ↔ PC<br>
+
+<img width="1919" height="1078" alt="image" src="https://github.com/user-attachments/assets/fc875450-26ee-4d2a-8ad0-e1e19d65f46c" />
+
+
+<img width="1919" height="1078" alt="image" src="https://github.com/user-attachments/assets/236c0379-20f3-4753-87e4-e16097759942" />
+
+
+
+
 ________________________________________<br>
 # Result
 The IPv4 subnetting scheme was successfully designed and implemented. Routers, switches, and PCs were configured with correct addressing. Connectivity within LANs and across WAN was verified.

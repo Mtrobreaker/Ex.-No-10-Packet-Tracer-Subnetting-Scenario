@@ -18,7 +18,7 @@ ________________________________________<br>
 ________________________________________
 # Network Topology Diagram
 (Insert your Packet Tracer screenshot showing R1 ↔ R2 serial link, each router connected to two switches with PCs attached.)<br>
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/f8921dc0-8fb9-4cce-9a1f-2eaac6ce1c47" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/f8921dc0-8fb9-4cce-9a1f-2eaac6ce1c47" /> 
 
 # Addressing Table
 Device	Interface	IP Address	Subnet Mask	Default Gateway<br>
